@@ -1,0 +1,18 @@
+[Unit]
+Description=digest-bot (personal AI digest aggregator)
+After=network-online.target ollama.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=sergey
+WorkingDirectory=/home/sergey/digest-bot
+EnvironmentFile=/home/sergey/digest-bot/.env
+ExecStart=/home/sergey/digest-bot/.venv/bin/python -m digest_bot.main
+Restart=always
+RestartSec=10
+StandardOutput=append:/home/sergey/digest-bot/logs/app.log
+StandardError=append:/home/sergey/digest-bot/logs/app.log
+
+[Install]
+WantedBy=multi-user.target

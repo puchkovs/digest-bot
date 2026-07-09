@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Env / secrets
+.env
+.env.local
+*.env
+!.env.example
+
+# Data / DB
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.wal
+*.shm
+
+# Logs
+logs/
+*.log
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Ollama
+.ollama/
+
+# Telethon sessions
+*.session
+*.session-journal
+
+# Local artifacts
+.cache/
+.pytest_cache/
+.ruff_cache/
+htmlcov/
+*.egg-info/
