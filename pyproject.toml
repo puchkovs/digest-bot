@@ -9,7 +9,7 @@ description = "Personal AI digest aggregator: RSS + Telegram + LLM summarization
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-authors = [{ name = "oxso1teee" }]
+authors = [{ name = "Sergey Puchkov" }]
 
 [tool.setuptools.packages.find]
 where = ["src"]
