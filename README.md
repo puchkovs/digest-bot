@@ -188,4 +188,4 @@ digest-bot/
 
 ## 📜 Лицензия
 
-MIT © [oxso1teee](https://github.com/oxso1teee)
+MIT © Sergey Puchkov ([@puchkovs](https://github.com/puchkovs); formerly `oxso1teee`)
